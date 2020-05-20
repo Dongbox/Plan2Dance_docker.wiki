@@ -33,22 +33,17 @@ Learn to use docker-compose and docker to manage your projects
 
 ***
 
-## Brief Introduction
+## 3.Brief Introduction
+* ### Consists
+> Plan2Dace contains two containers: `p2d_backend`, `p2d_database`\
+> `p2d_backend` consists of PLan2Dance system and Django service.\
+> `p2d_database` is mysql
 
-> Plan2Dace contains two containers: p2d_backend, p2d_database
+* ### Relate to your physical machine
 
-> p2d_backend consists of PLan2Dance system and Django service.
-
-> p2d_database is mysql
-
-### Relate to your physical machine
-
-> The default port of `p2d_backend` is `8081`, you can change it in  `docker-compose.yml`.
-
-> The default port of `p2d_database` is `3304`, also attention to the `docker-compose.yml`.
-
-> Warning: do not change the project's ports
-
-> Like 3304:3306, just change the `3304` and retain the `3306`
-
-> Cause the Django will connect to MySQL using `3306`
+> The default port of `p2d_backend` is `8081`, you can change it in  `docker-compose.yml`.\
+> The default port of `p2d_database` is `3304`, also attention to the `docker-compose.yml`.\
+> Warning: do not change the project's ports\
+> For example `3304:3306`, please only change the `3304` and retain the `3306`\
+> Cause the Django will connect to MySQL using `3306`\
+> `docker-compose` will default make a new network to our project, the port `3306` is face to this network and it will not influence your local network port. 
